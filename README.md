@@ -64,7 +64,68 @@ The most influential features for predicting churn (by logistic regression coeff
 - matplotlib
 - scikit-learn
 
-Install via:
+---
 
-```bash
-pip install -r requirements.txt
+## 🧠 Model Evaluation and Insights
+
+This section presents the evaluation results for the churn prediction model, including performance metrics, classification report, ROC-AUC curve, and confusion matrix. These visualizations provide a comprehensive overview of how well the model differentiates between **churn** and **no churn** customers.
+
+---
+
+### 📊 1. Classification Report Heatmap
+
+![Classification Report Heatmap](images/Classification_Report_Heatmap.png)
+
+The classification report heatmap summarizes the model’s **precision**, **recall**, and **F1-score** for both classes:
+
+| Metric | No Churn | Chichurn | 
+|--------|-----------|-------|
+| **Precision** | 0.92 | 0.94 |
+| **Recall** | 0.96 | 0.86 |
+| **F1-score** | 0.94 | 0.90 |
+
+**Interpretation:**
+- The model performs **very well overall**, with an average F1-score around **0.93**.  
+- **High recall (0.96)** for **No Churn** indicates the model correctly identifies most non-churning customers.  
+- **Slightly lower recall (0.86)** for **Churn** shows that while the model is strong, a few churners are being misclassified as non-churners.  
+- The **balanced precision and recall** across both classes suggest the model maintains a healthy trade-off between false positives and false negatives.
+
+---
+
+### 📈 2. ROC Curve and AUC Score
+
+![ROC Curve and AUC Score](images/ROC_Curve_and_AUC_Score.png)
+
+The **Receiver Operating Characteristic (ROC)** curve measures the model’s ability to distinguish between classes.
+
+- **AUC = 0.971**
+
+**Interpretation:**
+- An **AUC score of 0.971** demonstrates **excellent discrimination** — the model can effectively separate churners from non-churners.  
+- The curve rises sharply toward the top-left corner, which confirms **high true positive rates** with **low false positive rates**.  
+- The model is highly effective in both recall and precision across different classification thresholds.
+
+---
+
+### 🔍 3. Confusion Matrix
+
+![Confusion Matrix](images/Confusion_Matrix.png)
+
+|                | **Predicted: No Churn** | **Predicted: Churn** |
+|----------------|--------------------------|----------------------|
+| **Actual: No Churn** | 220 | 8  |
+| **Actual: Churn** | 19 | 120 |
+
+**Interpretation:**
+- The model correctly predicted **220 true negatives** and **120 true positives**.  
+- Only **27 misclassifications** (19 false negatives + 8 false positives) out of the total sample indicate **very high accuracy**.  
+- **False negatives (19)** — when churners are predicted as non-churners — are slightly higher than false positives, which aligns with the lower recall in the churn class.
+
+---
+
+### ✅ Overall Summary
+
+- The churn prediction model demonstrates **strong generalization** with an **AUC of 0.97** and **weighted average F1-score of 0.93**.  
+- It effectively captures both customer retention and churn patterns.  
+- Future improvements can focus on **increasing recall for churn prediction** (e.g., through feature engineering, class weighting, or threshold tuning) to minimize missed churners.
+
