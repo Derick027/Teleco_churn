@@ -74,7 +74,6 @@ This section presents the evaluation results for the churn prediction model, inc
 
 ### 📊 1. Classification Report Heatmap
 
-![Classification Report Heatmap](images/Classification_Report_Heatmap.png)
 
 The classification report heatmap summarizes the model’s **precision**, **recall**, and **F1-score** for both classes:
 
@@ -94,7 +93,6 @@ The classification report heatmap summarizes the model’s **precision**, **reca
 
 ### 📈 2. ROC Curve and AUC Score
 
-![ROC Curve and AUC Score](images/ROC_Curve_and_AUC_Score.png)
 
 The **Receiver Operating Characteristic (ROC)** curve measures the model’s ability to distinguish between classes.
 
@@ -109,7 +107,6 @@ The **Receiver Operating Characteristic (ROC)** curve measures the model’s abi
 
 ### 🔍 3. Confusion Matrix
 
-![Confusion Matrix](images/Confusion_Matrix.png)
 
 |                | **Predicted: No Churn** | **Predicted: Churn** |
 |----------------|--------------------------|----------------------|
