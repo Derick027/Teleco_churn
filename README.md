@@ -2,6 +2,16 @@
 
 This project uses logistic regression to predict customer churn based on telecom usage data and customer attributes. The goal is to identify which customers are likely to cancel their subscription, enabling proactive retention strategies.
 
+## 🎯 Project Objectives
+
+1. 📈 **Predict customer churn** using historical telecom data by building a supervised machine learning model that classifies customers as likely to churn or not.
+
+2. 💡 **Identify key drivers of churn** through feature selection and model interpretability, helping the business understand which factors most influence customer retention.
+
+3. 🧹 **Preprocess and engineer features** including cleaning data, encoding categorical variables, standardizing numerical values, and selecting relevant attributes for modeling.
+
+4. 📊 **Evaluate model performance** using key classification metrics such as Accuracy, Precision, Recall, F1-score, ROC-AUC, and Confusion Matrix to ensure reliable and explainable predictions.
+
 ---
 
 ## 📁 Project Structure
